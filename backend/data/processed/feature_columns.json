@@ -1,0 +1,11 @@
+[
+  "surface_temperature",
+  "target_depth",
+  "latitude",
+  "longitude",
+  "month",
+  "day_of_year",
+  "doy_sin",
+  "doy_cos",
+  "salinity"
+]

@@ -1,0 +1,43 @@
+{
+  "model": "XGBoost Regressor",
+  "dataset": "Real In-Situ Argo Profiling Floats (Ifremer GDAC)",
+  "test_samples_count": 6908,
+  "test_floats_count": 8,
+  "overall": {
+    "mae": 1.36,
+    "rmse": 1.968,
+    "r2": 0.9274
+  },
+  "depth_strata": {
+    "0\u2013200 m": {
+      "samples": 2964,
+      "mae": 1.953,
+      "rmse": 2.381,
+      "r2": 0.8775
+    },
+    "200\u2013500 m": {
+      "samples": 2958,
+      "mae": 2.302,
+      "rmse": 2.819,
+      "r2": -4.5643
+    },
+    "500\u20131000 m": {
+      "samples": 2958,
+      "mae": 0.17,
+      "rmse": 0.199,
+      "r2": 0.9745
+    },
+    "1000\u20131500 m": {
+      "samples": 986,
+      "mae": 0.276,
+      "rmse": 0.281,
+      "r2": -8.8468
+    },
+    "1500\u20132000 m": {
+      "samples": 0,
+      "mae": null,
+      "rmse": null,
+      "r2": null
+    }
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "location": {
+    "latitude": 14.2,
+    "longitude": 88.6,
+    "ocean_basin": "Bay of Bengal",
+    "region": "Bay of Bengal",
+    "lat_formatted": "14.20\u00b0 N",
+    "lon_formatted": "88.60\u00b0 E"
+  },
+  "observation_date": "18 Sep 2026 12:00 UTC",
+  "surface_observations": {
+    "nrt_telemetry": {
+      "value": 30.1,
+      "unit": "\u00b0C",
+      "observation_time": "2026-09-18 17:45 UTC",
+      "product_time": "2026-09-18 17:45 UTC",
+      "retrieved_at": "2026-09-18T17:48:57.793714+00:00",
+      "source": "NOAA ACSPO / Geo-Polar Blended NRT Satellite",
+      "latency": "3m",
+      "status": "near_real_time",
+      "display_status": "REAL-TIME / NRT TELEMETRY",
+      "provenance": "OBSERVED",
+      "live_fetched": true
+    },
+    "ostia_l4_analysis": {
+      "value": 29.95,
+      "unit": "\u00b0C",
+      "analysis_date": "18 Sep 2026 12:00 UTC",
+      "product_id": "SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+      "dataset_name": "cmems_SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+      "source": "Copernicus Marine OSTIA L4 Foundation SST Analysis (0.05\u00b0)",
+      "status": "LATEST OCEAN ANALYSIS",
+      "provenance": "OSTIA L4 ANALYSIS",
+      "quality_flag": "Level-4 Multi-Sensor Analysed Foundation SST",
+      "baseline_use": "Baseline for SST map, historical comparison, and deep ML model"
+    },
+    "sst_c": 29.95,
+    "sst_unit": "\u00b0C",
+    "sst_category": "Copernicus Foundation Analysis",
+    "sst_source": "Copernicus Marine OSTIA L4 Daily SST Analysis",
+    "sst_observed_at": "18 Sep 2026 12:00 UTC",
+    "sst_retrieved_at": "2026-09-18T17:49:04.214431+00:00",
+    "sst_status": "LATEST OCEAN ANALYSIS",
+    "ssha_m": 0.114,
+    "ssha_unit": "m",
+    "ssha_source": "SEALEVEL_GLO_PHY_L4_NRT_OBSERVATIONS_008_046",
+    "ssha_observed_at": "2026-09-18",
+    "ssha_status": "LATEST ANALYSIS",
+    "wind_ms": 2.7,
+    "wind_direction_deg": 340.0,
+    "wind_unit": "m/s",
+    "wind_source": "MetOp ASCAT + ECMWF Atmospheric Forcing (Live NRT)",
+    "wind_observed_at": "2026-09-18T17:49:03.575175+00:00",
+    "wind_status": "REAL-TIME / NRT TELEMETRY",
+    "chlorophyll_mg_m3": 0.8,
+    "chlorophyll_unit": "mg/m\u00b3",
+    "chlorophyll_source": "Copernicus Ocean Colour OLCI L4 NRT (Merged Sentinel-3 / MODIS)",
+    "chlorophyll_observed_at": "2026-09-18T12:00:00Z",
+    "chlorophyll_status": "MODEL DATA"
+  },
+  "ai_predictions": [
+    {
+      "depth_m": 0,
+      "temperature_c": 29.95,
+      "source": "Copernicus Marine OSTIA L4 Daily SST Analysis",
+      "provenance": "Observed",
+      "category": "Satellite Surface Observed"
+    },
+    {
+      "depth_m": 50,
+      "temperature_c": 29.11,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 100,
+      "temperature_c": 23.31,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 200,
+      "temperature_c": 14.77,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 300,
+      "temperature_c": 11.87,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 500,
+      "temperature_c": 10.11,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 700,
+      "temperature_c": 8.66,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    },
+    {
+      "depth_m": 1000,
+      "temperature_c": 6.86,
+      "source": "OceanLens-PINN-GBR",
+      "provenance": "AI Estimated",
+      "category": "AI Estimated"
+    }
+  ],
+  "argo_validation": {
+    "profile_id": "4903775",
+    "available": true,
+    "distance_km": 11.69,
+    "time_difference_hours": 19323.5,
+    "observed_at": "2024-07-05T14:16:56Z",
+    "rmse_c": 1.321,
+    "mae_c": 0.875,
+    "matched_depths_count": 8,
+    "status": "QC_PASS",
+    "validation_status": "PARTIALLY VERIFIED",
+    "warning": "Validation Quality: LIMITED \u2014 The nearest independent Argo float #4903775 is 11.69 km / 19323.5 hours from observation. Used as regional supporting validation.",
+    "depth_profile": [
+      {
+        "depth": 0,
+        "temperature": 29.61,
+        "salinity": 33.27,
+        "actual_depth_m": 0.1,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 50,
+        "temperature": 29.61,
+        "salinity": 33.26,
+        "actual_depth_m": 45.7,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 100,
+        "temperature": 20.16,
+        "salinity": 34.79,
+        "actual_depth_m": 95.1,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 200,
+        "temperature": 13.0,
+        "salinity": 35.01,
+        "actual_depth_m": 195.1,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 300,
+        "temperature": 11.66,
+        "salinity": 35.04,
+        "actual_depth_m": 287.6,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 500,
+        "temperature": 10.23,
+        "salinity": 35.04,
+        "actual_depth_m": 487.8,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 700,
+        "temperature": 8.93,
+        "salinity": 35.01,
+        "actual_depth_m": 688.2,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      },
+      {
+        "depth": 1000,
+        "temperature": 7.2,
+        "salinity": 34.96,
+        "actual_depth_m": 987.7,
+        "qc": "1",
+        "provenance": "Observed (In-Situ Float Ground Truth)"
+      }
+    ],
+    "provenance": "Observed (In-Situ Float Ground Truth)"
+  },
+  "copernicus_reference": {
+    "available": false,
+    "source": "Copernicus Marine Reanalysis (GLORYS12V1)",
+    "status": "REFERENCE MODEL",
+    "values": [],
+    "message": "Unavailable for current instantaneous observation. Reanalysis operates on delayed monthly release."
+  },
+  "data_quality": {
+    "sst_quality": "NOMINAL",
+    "argo_quality": "WMO / Argo Real-time QC Flag 1 (Good)",
+    "evidence_status": "PARTIALLY VERIFIED"
+  },
+  "evidence_status": "PARTIALLY VERIFIED",
+  "data_provenance": {
+    "surface": "OBSERVED",
+    "subsurface": "AI ESTIMATED",
+    "validation": "OBSERVED (IN-SITU)",
+    "climatology": "REFERENCE MODEL"
+  },
+  "warnings": [
+    "Validation Quality: LIMITED \u2014 The nearest independent Argo float #4903775 is 11.69 km / 19323.5 hours from observation. Used as regional supporting validation."
+  ],
+  "generated_at": "2026-09-18T17:49:04.214431+00:00",
+  "pipeline_raw": {
+    "step_1_copernicus_sst": {
+      "step": 1,
+      "service": "Copernicus Marine & NOAA NRT Telemetry",
+      "parameter": "Sea Surface Temperature (SST)",
+      "lat": 14.2,
+      "lon": 88.6,
+      "date": "2026-09-18",
+      "sst_celsius": 29.95,
+      "unit": "\u00b0C",
+      "source": "Copernicus Marine OSTIA L4 Daily SST Analysis",
+      "status": "LATEST OCEAN ANALYSIS",
+      "provenance": "OSTIA L4 ANALYSIS",
+      "nrt_telemetry": {
+        "value": 30.1,
+        "unit": "\u00b0C",
+        "observation_time": "2026-09-18 17:45 UTC",
+        "product_time": "2026-09-18 17:45 UTC",
+        "retrieved_at": "2026-09-18T17:48:57.793714+00:00",
+        "source": "NOAA ACSPO / Geo-Polar Blended NRT Satellite",
+        "latency": "3m",
+        "status": "near_real_time",
+        "display_status": "REAL-TIME / NRT TELEMETRY",
+        "provenance": "OBSERVED",
+        "live_fetched": true
+      },
+      "ostia_l4_analysis": {
+        "value": 29.95,
+        "unit": "\u00b0C",
+        "analysis_date": "18 Sep 2026 12:00 UTC",
+        "product_id": "SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+        "dataset_name": "cmems_SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+        "source": "Copernicus Marine OSTIA L4 Foundation SST Analysis (0.05\u00b0)",
+        "status": "LATEST OCEAN ANALYSIS",
+        "provenance": "OSTIA L4 ANALYSIS",
+        "quality_flag": "Level-4 Multi-Sensor Analysed Foundation SST",
+        "baseline_use": "Baseline for SST map, historical comparison, and deep ML model"
+      },
+      "live_fetched": true,
+      "product_id": "SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+      "timestamp": "2026-09-18T17:48:57.793714+00:00"
+    },
+    "step_2_argo_profile": {
+      "step": 2,
+      "service": "Argo Global Data Assembly Centre (Ifremer GDAC)",
+      "float_matched": true,
+      "float_id": "4903775",
+      "platform_name": "Argo Float 4903775 (Ifremer GDAC In-Situ)",
+      "target_lat": 14.2,
+      "target_lon": 88.6,
+      "float_lat": 14.1,
+      "float_lon": 88.56666666666666,
+      "distance_km": 11.69,
+      "time_difference_hours": 19323.5,
+      "observation_date": "2024-07-05T14:16:56Z",
+      "observed_at": "2024-07-05T14:16:56Z",
+      "retrieved_at": "2026-09-18T17:49:02.668623+00:00",
+      "depth_profile": [
+        {
+          "depth": 0,
+          "temperature": 29.61,
+          "salinity": 33.27,
+          "actual_depth_m": 0.1,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 50,
+          "temperature": 29.61,
+          "salinity": 33.26,
+          "actual_depth_m": 45.7,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 100,
+          "temperature": 20.16,
+          "salinity": 34.79,
+          "actual_depth_m": 95.1,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 200,
+          "temperature": 13.0,
+          "salinity": 35.01,
+          "actual_depth_m": 195.1,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 300,
+          "temperature": 11.66,
+          "salinity": 35.04,
+          "actual_depth_m": 287.6,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 500,
+          "temperature": 10.23,
+          "salinity": 35.04,
+          "actual_depth_m": 487.8,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 700,
+          "temperature": 8.93,
+          "salinity": 35.01,
+          "actual_depth_m": 688.2,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        },
+        {
+          "depth": 1000,
+          "temperature": 7.2,
+          "salinity": 34.96,
+          "actual_depth_m": 987.7,
+          "qc": "1",
+          "provenance": "Observed (In-Situ Float Ground Truth)"
+        }
+      ],
+      "depth_coverage": {
+        "0": true,
+        "50": true,
+        "100": true,
+        "200": true,
+        "300": true,
+        "500": true,
+        "700": true,
+        "1000": true
+      },
+      "levels_count": 8,
+      "raw_levels_count": 104,
+      "live_fetched": true,
+      "quality_flag": "WMO / Argo Real-time QC Flag 1 (Good)",
+      "validation_status": "PARTIALLY VERIFIED",
+      "warning": "Validation Quality: LIMITED \u2014 The nearest independent Argo float #4903775 is 11.69 km / 19323.5 hours from observation. Used as regional supporting validation.",
+      "provenance": "Observed (In-Situ Float Ground Truth)",
+      "timestamp": "2026-09-18T17:49:02.668623+00:00"
+    },
+    "step_3_backend_storage": {
+      "status": "success",
+      "message": "Observation and Argo profile stored successfully in SQLite backend.",
+      "observation_id": 1425,
+      "argo_id": 1425,
+      "lat": 14.2,
+      "lon": 88.6,
+      "date": "2026-09-18",
+      "sst": 29.95,
+      "ssha": 0.114,
+      "wind_speed": 2.7,
+      "argo_float_id": "4903775",
+      "argo_distance_km": 11.69,
+      "levels_stored": 8,
+      "stored_at": "2026-09-18T17:49:03.636917"
+    },
+    "step_4_ssha_wind": {
+      "step": 4,
+      "service": "Copernicus Altimetry & ASCAT Scatterometer",
+      "lat": 14.2,
+      "lon": 88.6,
+      "date": "2026-09-18",
+      "ssha_meters": 0.114,
+      "ssha_unit": "m",
+      "ssha_product": "SEALEVEL_GLO_PHY_L4_NRT_OBSERVATIONS_008_046",
+      "wind_speed_ms": 2.7,
+      "wind_speed_unit": "m/s",
+      "wind_direction_deg": 340.0,
+      "wind_u_ms": 0.92,
+      "wind_v_ms": -2.54,
+      "wind_source": "MetOp ASCAT + ECMWF Atmospheric Forcing (Live NRT)",
+      "live_fetched": true,
+      "quality_flag": "VALID (Multi-Mission Merged)",
+      "timestamp": "2026-09-18T17:49:03.575175+00:00"
+    },
+    "step_5_ml_subsurface_model": {
+      "step": 5,
+      "model_name": "GradientBoostingRegressor (Trained on Real Argo In-Situ)",
+      "model_version": "GBR-v1.0",
+      "inputs": {
+        "lat": 14.2,
+        "lon": 88.6,
+        "sst_celsius": 29.95,
+        "ssha_meters": 0.114,
+        "wind_speed_ms": 2.7,
+        "date": "2026-09-18"
+      },
+      "predicted_profile": [
+        {
+          "depth": 0,
+          "temperature": 30.25
+        },
+        {
+          "depth": 50,
+          "temperature": 29.11
+        },
+        {
+          "depth": 100,
+          "temperature": 23.31
+        },
+        {
+          "depth": 200,
+          "temperature": 14.77
+        },
+        {
+          "depth": 300,
+          "temperature": 11.87
+        },
+        {
+          "depth": 500,
+          "temperature": 10.11
+        },
+        {
+          "depth": 700,
+          "temperature": 8.66
+        },
+        {
+          "depth": 1000,
+          "temperature": 6.86
+        }
+      ],
+      "thermocline_d20_depth_m": 138.8,
+      "ocean_heat_content_kj_cm2": 79.6,
+      "cyclone_intensification_favorable": true,
+      "timestamp": "2026-09-18T17:49:04.213408+00:00"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.oceanlens.app",
+  "appName": "OceanLens",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
